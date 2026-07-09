@@ -1,0 +1,33 @@
+.grid .item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12rpx 0;
+  border-bottom: 1rpx solid #e8f0e8;
+}
+
+.label {
+  color: #6b7f72;
+}
+
+.value {
+  color: #3d5f4f;
+  font-weight: 600;
+}
+
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.detail {
+  padding: 12rpx 0;
+  border-bottom: 1rpx solid #e8f0e8;
+}
+
+.detail-title {
+  display: block;
+  font-weight: 600;
+  color: #3d5f4f;
+}

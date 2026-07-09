@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="card panel">
+    <view class="page-title">学生登录</view>
+
+    <view class="row">
+      <text class="label">用户名</text>
+      <input class="input" placeholder="请输入用户名" value="{{username}}" bindinput="onUsername" />
+    </view>
+    <view class="row">
+      <text class="label">密码</text>
+      <input class="input" password placeholder="请输入密码" value="{{password}}" bindinput="onPassword" />
+    </view>
+
+    <view class="controls">
+      <button class="btn-primary" loading="{{loading}}" bindtap="handleLogin">登录</button>
+    </view>
+    <view class="tips error" wx:if="{{errorMsg}}">{{errorMsg}}</view>
+  </view>
+</view>

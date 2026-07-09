@@ -1,0 +1,188 @@
+/* 教师端护眼主题（暖米 / 浅褐书卷色，稳重温和、低刺激） */
+.teacher-theme {
+  --tc-bg: #f0ebe3;
+  --tc-bg-soft: #f7f3ec;
+  --tc-surface: #fcfaf6;
+  --tc-surface-alt: #f2ece4;
+  --tc-border: #d5cbb8;
+  --tc-border-soft: #e6dfd2;
+  --tc-primary: #8a7355;
+  --tc-primary-dark: #6f5c44;
+  --tc-primary-deep: #574a38;
+  --tc-text: #4a4034;
+  --tc-text-muted: #7a7064;
+  --tc-shadow: rgba(111, 92, 68, 0.08);
+  --tc-shadow-strong: rgba(111, 92, 68, 0.12);
+}
+
+body.teacher-theme {
+  background: linear-gradient(160deg, #ebe4d8 0%, #f3ede4 45%, #f8f4ee 100%);
+}
+
+.admin-shell.teacher-theme {
+  background: transparent;
+}
+
+/* 侧边栏 */
+.admin-shell.teacher-theme .sidebar {
+  background: linear-gradient(180deg, #f5f0e8 0%, #e8e0d4 100%);
+  color: var(--tc-text);
+  border-right: 1px solid var(--tc-border);
+}
+
+.admin-shell.teacher-theme .sidebar .brand h1 {
+  color: var(--tc-primary-deep);
+}
+
+.admin-shell.teacher-theme .sidebar .brand p {
+  color: var(--tc-primary);
+}
+
+.admin-shell.teacher-theme .sidebar .menu-item {
+  color: #5c5246;
+}
+
+.admin-shell.teacher-theme .sidebar .menu-item:hover {
+  background: rgba(138, 115, 85, 0.12);
+  color: var(--tc-primary-deep);
+}
+
+.admin-shell.teacher-theme .sidebar .menu-item.router-link-active {
+  background: var(--tc-primary);
+  color: #fdfaf5;
+}
+
+.admin-shell.teacher-theme .sidebar .menu-toggle {
+  color: #5c5246;
+}
+
+/* 顶栏与内容区 */
+.admin-shell.teacher-theme .topbar.card {
+  background: linear-gradient(180deg, var(--tc-surface) 0%, var(--tc-bg-soft) 100%);
+  border: 1px solid var(--tc-border-soft);
+  box-shadow: 0 6px 20px var(--tc-shadow);
+}
+
+.admin-shell.teacher-theme .breadcrumb {
+  color: var(--tc-primary);
+}
+
+.admin-shell.teacher-theme .page-title {
+  color: var(--tc-primary-deep);
+}
+
+.admin-shell.teacher-theme .content {
+  background: rgba(252, 250, 246, 0.96);
+  border: 1px solid var(--tc-border-soft);
+  box-shadow: 0 10px 28px var(--tc-shadow);
+}
+
+.admin-shell.teacher-theme .role {
+  color: var(--tc-primary-dark);
+  background: var(--tc-border-soft);
+}
+
+.admin-shell.teacher-theme .top-avatar {
+  border-color: var(--tc-border);
+}
+
+.admin-shell.teacher-theme .top-avatar.placeholder {
+  background: var(--tc-surface-alt);
+  color: var(--tc-text-muted);
+}
+
+/* 页面通用组件 */
+.teacher-theme .card {
+  background: var(--tc-surface);
+  border: 1px solid var(--tc-border-soft);
+  box-shadow: 0 6px 20px var(--tc-shadow);
+}
+
+.teacher-theme .page-head h2,
+.teacher-theme .head h2,
+.teacher-theme h2 {
+  color: var(--tc-primary-deep);
+}
+
+.teacher-theme .page-head p,
+.teacher-theme .sub,
+.teacher-theme .hint,
+.teacher-theme .empty-tip {
+  color: var(--tc-text-muted);
+}
+
+.teacher-theme .btn-primary {
+  background: linear-gradient(135deg, var(--tc-primary), var(--tc-primary-dark));
+  box-shadow: 0 4px 12px rgba(111, 92, 68, 0.18);
+}
+
+.teacher-theme .btn-primary:hover {
+  box-shadow: 0 6px 16px rgba(111, 92, 68, 0.24);
+}
+
+.teacher-theme .op-btn {
+  border-color: var(--tc-border);
+  background: var(--tc-surface);
+  color: var(--tc-primary-deep);
+}
+
+.teacher-theme .op-btn:hover {
+  background: var(--tc-surface-alt);
+  border-color: var(--tc-primary);
+}
+
+.teacher-theme input,
+.teacher-theme select,
+.teacher-theme textarea {
+  border-color: var(--tc-border);
+  background: var(--tc-surface);
+}
+
+.teacher-theme input:focus,
+.teacher-theme select:focus,
+.teacher-theme textarea:focus {
+  border-color: var(--tc-primary);
+  box-shadow: 0 0 0 3px rgba(138, 115, 85, 0.14);
+  outline: none;
+}
+
+.teacher-theme table th {
+  background: var(--tc-surface-alt);
+  color: var(--tc-primary-deep);
+}
+
+.teacher-theme table td {
+  border-bottom-color: var(--tc-border-soft);
+}
+
+.teacher-theme .tag.active,
+.teacher-theme .tag.pending {
+  background: #ebe3d6;
+  color: var(--tc-primary-dark);
+}
+
+.teacher-theme .tag.done,
+.teacher-theme .tag.ok {
+  background: #e2e8df;
+  color: #4a6354;
+}
+
+.teacher-theme .tag.overdue,
+.teacher-theme .tag.rejected,
+.teacher-theme .danger {
+  color: #9f4f4f;
+}
+
+.teacher-theme .mask {
+  background: rgba(74, 64, 52, 0.22);
+}
+
+.teacher-theme .modal {
+  border: 1px solid var(--tc-border-soft);
+  box-shadow: 0 14px 36px var(--tc-shadow-strong);
+}
+
+.teacher-theme .link,
+.teacher-theme .link-btn {
+  color: var(--tc-primary-dark);
+}

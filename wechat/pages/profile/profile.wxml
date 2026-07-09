@@ -1,0 +1,17 @@
+<view class="container">
+  <view class="card profile">
+    <text class="name">{{user.name || user.username}}</text>
+    <text class="meta">用户名：{{user.username}}</text>
+    <text class="meta">学号：{{user.student_no || '-'}}</text>
+    <text class="meta">角色：学生</text>
+  </view>
+
+  <view class="card menu-list">
+    <view class="menu-row" bindtap="go" data-url="/pages/team/team">我的团队</view>
+    <view class="menu-row" bindtap="go" data-url="/pages/topic/topic">我的课题</view>
+    <view class="menu-row" bindtap="go" data-url="/pages/grade/grade">我的成绩</view>
+    <view class="menu-row" bindtap="go" data-url="/pages/messages/messages">站内消息</view>
+  </view>
+
+  <button class="btn-secondary logout" bindtap="handleLogout">退出登录</button>
+</view>

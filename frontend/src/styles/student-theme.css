@@ -1,0 +1,188 @@
+/* 学生端护眼主题（豆沙绿 / 浅米绿，低饱和度、低刺激） */
+.student-theme {
+  --st-bg: #e8f0e8;
+  --st-bg-soft: #f2f7f2;
+  --st-surface: #fafbf8;
+  --st-surface-alt: #eef4ee;
+  --st-border: #c8d9c8;
+  --st-border-soft: #dce8dc;
+  --st-primary: #5f8f72;
+  --st-primary-dark: #4a7560;
+  --st-primary-deep: #3d5f4f;
+  --st-text: #3d4f44;
+  --st-text-muted: #6b7f72;
+  --st-shadow: rgba(74, 117, 96, 0.08);
+  --st-shadow-strong: rgba(74, 117, 96, 0.12);
+}
+
+body.student-theme {
+  background: linear-gradient(160deg, #e3efe3 0%, #edf4ed 45%, #f4f8f4 100%);
+}
+
+.admin-shell.student-theme {
+  background: transparent;
+}
+
+/* 侧边栏 */
+.admin-shell.student-theme .sidebar {
+  background: linear-gradient(180deg, #f0f6f0 0%, #e2ece2 100%);
+  color: var(--st-text);
+  border-right: 1px solid var(--st-border);
+}
+
+.admin-shell.student-theme .sidebar .brand h1 {
+  color: var(--st-primary-deep);
+}
+
+.admin-shell.student-theme .sidebar .brand p {
+  color: var(--st-primary);
+}
+
+.admin-shell.student-theme .sidebar .menu-item {
+  color: #4a5f52;
+}
+
+.admin-shell.student-theme .sidebar .menu-item:hover {
+  background: rgba(95, 143, 114, 0.14);
+  color: var(--st-primary-deep);
+}
+
+.admin-shell.student-theme .sidebar .menu-item.router-link-active {
+  background: var(--st-primary);
+  color: #f8fcf9;
+}
+
+.admin-shell.student-theme .sidebar .menu-toggle {
+  color: #4a5f52;
+}
+
+/* 顶栏与内容区 */
+.admin-shell.student-theme .topbar.card {
+  background: linear-gradient(180deg, var(--st-surface) 0%, var(--st-bg-soft) 100%);
+  border: 1px solid var(--st-border-soft);
+  box-shadow: 0 6px 20px var(--st-shadow);
+}
+
+.admin-shell.student-theme .breadcrumb {
+  color: var(--st-primary);
+}
+
+.admin-shell.student-theme .page-title {
+  color: var(--st-primary-deep);
+}
+
+.admin-shell.student-theme .content {
+  background: rgba(250, 251, 248, 0.96);
+  border: 1px solid var(--st-border-soft);
+  box-shadow: 0 10px 28px var(--st-shadow);
+}
+
+.admin-shell.student-theme .role {
+  color: var(--st-primary-dark);
+  background: var(--st-border-soft);
+}
+
+.admin-shell.student-theme .top-avatar {
+  border-color: var(--st-border);
+}
+
+.admin-shell.student-theme .top-avatar.placeholder {
+  background: var(--st-surface-alt);
+  color: var(--st-text-muted);
+}
+
+/* 页面通用组件 */
+.student-theme .card {
+  background: var(--st-surface);
+  border: 1px solid var(--st-border-soft);
+  box-shadow: 0 6px 20px var(--st-shadow);
+}
+
+.student-theme .page-head h2,
+.student-theme .head h2,
+.student-theme h2 {
+  color: var(--st-primary-deep);
+}
+
+.student-theme .page-head p,
+.student-theme .sub,
+.student-theme .hint,
+.student-theme .empty-tip {
+  color: var(--st-text-muted);
+}
+
+.student-theme .btn-primary {
+  background: linear-gradient(135deg, var(--st-primary), var(--st-primary-dark));
+  box-shadow: 0 4px 12px rgba(74, 117, 96, 0.18);
+}
+
+.student-theme .btn-primary:hover {
+  box-shadow: 0 6px 16px rgba(74, 117, 96, 0.24);
+}
+
+.student-theme .op-btn {
+  border-color: var(--st-border);
+  background: var(--st-surface);
+  color: var(--st-primary-deep);
+}
+
+.student-theme .op-btn:hover {
+  background: var(--st-surface-alt);
+  border-color: var(--st-primary);
+}
+
+.student-theme input,
+.student-theme select,
+.student-theme textarea {
+  border-color: var(--st-border);
+  background: var(--st-surface);
+}
+
+.student-theme input:focus,
+.student-theme select:focus,
+.student-theme textarea:focus {
+  border-color: var(--st-primary);
+  box-shadow: 0 0 0 3px rgba(95, 143, 114, 0.14);
+  outline: none;
+}
+
+.student-theme table th {
+  background: var(--st-surface-alt);
+  color: var(--st-primary-deep);
+}
+
+.student-theme table td {
+  border-bottom-color: var(--st-border-soft);
+}
+
+.student-theme .tag.active,
+.student-theme .tag.pending {
+  background: #e0ece4;
+  color: var(--st-primary-dark);
+}
+
+.student-theme .tag.done,
+.student-theme .tag.ok {
+  background: #dce8df;
+  color: #3d6b4f;
+}
+
+.student-theme .tag.overdue,
+.student-theme .tag.rejected,
+.student-theme .danger {
+  color: #9f4f4f;
+}
+
+.student-theme .mask {
+  background: rgba(61, 79, 68, 0.2);
+}
+
+.student-theme .modal {
+  border: 1px solid var(--st-border-soft);
+  box-shadow: 0 14px 36px var(--st-shadow-strong);
+}
+
+.student-theme .link,
+.student-theme .link-btn {
+  color: var(--st-primary-dark);
+}

@@ -1,0 +1,43 @@
+<view class="container">
+  <view class="welcome card">
+    <text class="page-title">你好，{{user.name || user.username || '同学'}}</text>
+    <text class="page-desc">实训项目管理系统学生端</text>
+    <view class="stats">
+      <view class="stat-item">
+        <text class="stat-num">{{unreadCount}}</text>
+        <text class="stat-label">未读消息</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="menu-grid">
+    <view class="menu-item" bindtap="go" data-url="/pages/team/team">
+      <text class="menu-title">我的团队</text>
+      <text class="menu-desc">创建/加入团队</text>
+    </view>
+    <view class="menu-item" bindtap="go" data-url="/pages/topic/topic">
+      <text class="menu-title">我的课题</text>
+      <text class="menu-desc">浏览与选题</text>
+    </view>
+    <view class="menu-item" bindtap="go" data-url="/pages/task/task">
+      <text class="menu-title">阶段任务</text>
+      <text class="menu-desc">提交与撤回</text>
+    </view>
+    <view class="menu-item" bindtap="go" data-url="/pages/attendance/attendance">
+      <text class="menu-title">签到</text>
+      <text class="menu-desc">在线签到</text>
+    </view>
+    <view class="menu-item" bindtap="go" data-url="/pages/grade/grade">
+      <text class="menu-title">我的成绩</text>
+      <text class="menu-desc">查看评分明细</text>
+    </view>
+    <view class="menu-item" bindtap="go" data-url="/pages/achievement/achievement">
+      <text class="menu-title">成果提交</text>
+      <text class="menu-desc">上传实训成果</text>
+    </view>
+    <view class="menu-item" bindtap="go" data-url="/pages/messages/messages">
+      <text class="menu-title">站内消息</text>
+      <text class="menu-desc">公告与通知</text>
+    </view>
+  </view>
+</view>

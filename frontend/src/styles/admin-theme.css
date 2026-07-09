@@ -1,0 +1,188 @@
+/* 管理员端护眼主题（浅灰蓝 / 雾蓝，沉稳专业、低刺激） */
+.admin-role-theme {
+  --ac-bg: #e8ecf1;
+  --ac-bg-soft: #f2f5f8;
+  --ac-surface: #fafbfc;
+  --ac-surface-alt: #eef2f6;
+  --ac-border: #c3ccd6;
+  --ac-border-soft: #d8dfe8;
+  --ac-primary: #5a6d82;
+  --ac-primary-dark: #485a6d;
+  --ac-primary-deep: #3a4654;
+  --ac-text: #3a424d;
+  --ac-text-muted: #6a7480;
+  --ac-shadow: rgba(72, 90, 109, 0.08);
+  --ac-shadow-strong: rgba(72, 90, 109, 0.12);
+}
+
+body.admin-role-theme {
+  background: linear-gradient(160deg, #e4e9ef 0%, #edf1f5 45%, #f4f6f9 100%);
+}
+
+.admin-shell.admin-role-theme {
+  background: transparent;
+}
+
+/* 侧边栏 */
+.admin-shell.admin-role-theme .sidebar {
+  background: linear-gradient(180deg, #f0f3f7 0%, #e2e8ef 100%);
+  color: var(--ac-text);
+  border-right: 1px solid var(--ac-border);
+}
+
+.admin-shell.admin-role-theme .sidebar .brand h1 {
+  color: var(--ac-primary-deep);
+}
+
+.admin-shell.admin-role-theme .sidebar .brand p {
+  color: var(--ac-primary);
+}
+
+.admin-shell.admin-role-theme .sidebar .menu-item {
+  color: #4f5863;
+}
+
+.admin-shell.admin-role-theme .sidebar .menu-item:hover {
+  background: rgba(90, 109, 130, 0.12);
+  color: var(--ac-primary-deep);
+}
+
+.admin-shell.admin-role-theme .sidebar .menu-item.router-link-active {
+  background: var(--ac-primary);
+  color: #f8fafc;
+}
+
+.admin-shell.admin-role-theme .sidebar .menu-toggle {
+  color: #4f5863;
+}
+
+/* 顶栏与内容区 */
+.admin-shell.admin-role-theme .topbar.card {
+  background: linear-gradient(180deg, var(--ac-surface) 0%, var(--ac-bg-soft) 100%);
+  border: 1px solid var(--ac-border-soft);
+  box-shadow: 0 6px 20px var(--ac-shadow);
+}
+
+.admin-shell.admin-role-theme .breadcrumb {
+  color: var(--ac-primary);
+}
+
+.admin-shell.admin-role-theme .page-title {
+  color: var(--ac-primary-deep);
+}
+
+.admin-shell.admin-role-theme .content {
+  background: rgba(250, 251, 252, 0.96);
+  border: 1px solid var(--ac-border-soft);
+  box-shadow: 0 10px 28px var(--ac-shadow);
+}
+
+.admin-shell.admin-role-theme .role {
+  color: var(--ac-primary-dark);
+  background: var(--ac-border-soft);
+}
+
+.admin-shell.admin-role-theme .top-avatar {
+  border-color: var(--ac-border);
+}
+
+.admin-shell.admin-role-theme .top-avatar.placeholder {
+  background: var(--ac-surface-alt);
+  color: var(--ac-text-muted);
+}
+
+/* 页面通用组件 */
+.admin-role-theme .card {
+  background: var(--ac-surface);
+  border: 1px solid var(--ac-border-soft);
+  box-shadow: 0 6px 20px var(--ac-shadow);
+}
+
+.admin-role-theme .page-head h2,
+.admin-role-theme .head h2,
+.admin-role-theme h2 {
+  color: var(--ac-primary-deep);
+}
+
+.admin-role-theme .page-head p,
+.admin-role-theme .sub,
+.admin-role-theme .hint,
+.admin-role-theme .empty-tip {
+  color: var(--ac-text-muted);
+}
+
+.admin-role-theme .btn-primary {
+  background: linear-gradient(135deg, var(--ac-primary), var(--ac-primary-dark));
+  box-shadow: 0 4px 12px rgba(72, 90, 109, 0.18);
+}
+
+.admin-role-theme .btn-primary:hover {
+  box-shadow: 0 6px 16px rgba(72, 90, 109, 0.24);
+}
+
+.admin-role-theme .op-btn {
+  border-color: var(--ac-border);
+  background: var(--ac-surface);
+  color: var(--ac-primary-deep);
+}
+
+.admin-role-theme .op-btn:hover {
+  background: var(--ac-surface-alt);
+  border-color: var(--ac-primary);
+}
+
+.admin-role-theme input,
+.admin-role-theme select,
+.admin-role-theme textarea {
+  border-color: var(--ac-border);
+  background: var(--ac-surface);
+}
+
+.admin-role-theme input:focus,
+.admin-role-theme select:focus,
+.admin-role-theme textarea:focus {
+  border-color: var(--ac-primary);
+  box-shadow: 0 0 0 3px rgba(90, 109, 130, 0.14);
+  outline: none;
+}
+
+.admin-role-theme table th {
+  background: var(--ac-surface-alt);
+  color: var(--ac-primary-deep);
+}
+
+.admin-role-theme table td {
+  border-bottom-color: var(--ac-border-soft);
+}
+
+.admin-role-theme .tag.active,
+.admin-role-theme .tag.pending {
+  background: #e2e8ef;
+  color: var(--ac-primary-dark);
+}
+
+.admin-role-theme .tag.done,
+.admin-role-theme .tag.ok {
+  background: #dfe8e4;
+  color: #4a6358;
+}
+
+.admin-role-theme .tag.overdue,
+.admin-role-theme .tag.rejected,
+.admin-role-theme .danger {
+  color: #9f4f4f;
+}
+
+.admin-role-theme .mask {
+  background: rgba(58, 70, 84, 0.22);
+}
+
+.admin-role-theme .modal {
+  border: 1px solid var(--ac-border-soft);
+  box-shadow: 0 14px 36px var(--ac-shadow-strong);
+}
+
+.admin-role-theme .link,
+.admin-role-theme .link-btn {
+  color: var(--ac-primary-dark);
+}

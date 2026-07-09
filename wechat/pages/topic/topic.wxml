@@ -1,0 +1,27 @@
+<view class="container">
+  <text class="page-title">我的课题</text>
+  <text class="page-desc">浏览课题并提交选题</text>
+
+  <view class="card" wx:if="{{selection}}">
+    <text class="section-title">我的选题</text>
+    <text class="meta">状态：{{selectionStatus}}</text>
+    <text class="meta">课题：{{selection.topic_title || '-'}}</text>
+    <text class="meta">课程：{{selection.outline_course_name || '-'}}</text>
+    <button class="btn-secondary" wx:if="{{selection.status !== 'approved'}}" bindtap="cancelSelect">撤销选题</button>
+  </view>
+
+  <view class="card topic" wx:for="{{topics}}" wx:key="id">
+    <text class="topic-title">{{item.title}}</text>
+    <text class="meta">课程：{{item.outline_course_name || '-'}}</text>
+    <text class="meta">分类/难度：{{item.category || '-'}} / {{item.difficulty || '-'}}</text>
+    <text class="meta">人数：{{item.selected_count}}/{{item.max_teams}}</text>
+    <button
+      class="btn-primary"
+      size="mini"
+      disabled="{{selectDisabled}}"
+      bindtap="selectTopic"
+      data-id="{{item.id}}"
+    >提交选题</button>
+  </view>
+  <view class="empty" wx:if="{{topics.length === 0}}">暂无课题</view>
+</view>

@@ -1,0 +1,36 @@
+<view class="container">
+  <text class="page-title">签到</text>
+  <text class="page-desc">在规定时间内填写老师提供的签到码</text>
+
+  <view class="stats card">
+    <view class="stat"><text class="num">{{rules.length}}</text><text class="label">任务</text></view>
+    <view class="stat"><text class="num">{{checkedCount}}</text><text class="label">已签</text></view>
+    <view class="stat"><text class="num">{{activeCount}}</text><text class="label">进行中</text></view>
+  </view>
+
+  <view class="card rule" wx:for="{{rules}}" wx:key="id">
+    <text class="rule-title">{{item.title}}</text>
+    <text class="meta">{{item.start_date}} ~ {{item.end_date}}</text>
+    <text class="meta">地点：{{item.location || '—'}}</text>
+    <view class="row-between">
+      <text class="tag {{item.statusClass}}">{{item.statusText}}</text>
+      <button
+        class="btn-primary"
+        size="mini"
+        disabled="{{item.checkinDisabled}}"
+        bindtap="openCheckin"
+        data-id="{{item.id}}"
+      >{{item.checkinLabel}}</button>
+    </view>
+  </view>
+  <view class="empty" wx:if="{{rules.length === 0}}">暂无签到任务</view>
+</view>
+
+<view class="modal-mask" wx:if="{{showModal}}" bindtap="closeModal">
+  <view class="modal card" catchtap="noop">
+    <text class="section-title">填写签到码</text>
+    <input class="input" placeholder="请输入签到码" value="{{checkinCode}}" bindinput="onCode" />
+    <button class="btn-primary" bindtap="submitCheckin">确定签到</button>
+    <button class="btn-secondary" bindtap="closeModal">取消</button>
+  </view>
+</view>

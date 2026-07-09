@@ -1,0 +1,21 @@
+<view class="container">
+  <text class="page-title">我的成绩</text>
+  <view class="empty" wx:if="{{!grade}}">暂无成绩，请等待教师评分</view>
+  <block wx:else>
+    <view class="card grid">
+      <view class="item"><text class="label">团队</text><text class="value">{{grade.team_name}}</text></view>
+      <view class="item"><text class="label">成果分</text><text class="value">{{grade.achievement_scoreText}}</text></view>
+      <view class="item"><text class="label">阶段任务平均分</text><text class="value">{{grade.process_scoreText}}</text></view>
+      <view class="item"><text class="label">综合分</text><text class="value">{{grade.total_scoreText}}</text></view>
+      <view class="item"><text class="label">等级</text><text class="value">{{grade.level || '-'}}</text></view>
+    </view>
+    <view class="card" wx:if="{{grade.stage_task_details && grade.stage_task_details.length}}">
+      <text class="section-title">阶段任务明细</text>
+      <view class="detail" wx:for="{{grade.stage_task_details}}" wx:key="task_id">
+        <text class="detail-title">{{item.task_title}}</text>
+        <text class="meta">本次任务分：{{item.final_scoreText}}</text>
+        <text class="meta">评语：{{item.feedback || '-'}}</text>
+      </view>
+    </view>
+  </block>
+</view>

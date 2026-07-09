@@ -1,0 +1,33 @@
+<view class="container">
+  <text class="page-title">阶段任务</text>
+  <text class="page-desc">提交内容与附件，截止后不可提交</text>
+
+  <view class="card task" wx:for="{{tasks}}" wx:key="id">
+    <view class="row-between">
+      <text class="task-title">{{item.title}}</text>
+      <text class="tag {{item.statusClass}}">{{item.statusText}}</text>
+    </view>
+    <text class="meta">课程：{{item.outline_course_name || '—'}}</text>
+    <text class="meta">截止：{{item.deadline}}</text>
+    <text class="meta">分值：{{item.score}}</text>
+    <text class="meta" wx:if="{{item.submission && item.submission.feedback}}">反馈：{{item.submission.feedback}}</text>
+    <view class="actions">
+      <button
+        class="btn-primary"
+        size="mini"
+        disabled="{{item.submitDisabled}}"
+        bindtap="goSubmit"
+        data-id="{{item.id}}"
+      >{{item.submitLabel}}</button>
+      <button
+        wx:if="{{item.task_status === 'completed'}}"
+        class="btn-secondary"
+        size="mini"
+        disabled="{{item.withdrawDisabled}}"
+        bindtap="withdraw"
+        data-id="{{item.id}}"
+      >撤回</button>
+    </view>
+  </view>
+  <view class="empty" wx:if="{{tasks.length === 0}}">暂无阶段任务</view>
+</view>

@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/index/index",
+    "pages/team/team",
+    "pages/topic/topic",
+    "pages/task/task",
+    "pages/task-submit/task-submit",
+    "pages/attendance/attendance",
+    "pages/grade/grade",
+    "pages/achievement/achievement",
+    "pages/messages/messages",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarTitleText": "TMSystem 学生端",
+    "navigationBarBackgroundColor": "#5f8f72",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#e8f0e8",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#6b7f72",
+    "selectedColor": "#3d5f4f",
+    "backgroundColor": "#fafbf8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "assets/tab/home.png",
+        "selectedIconPath": "assets/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/task/task",
+        "text": "任务",
+        "iconPath": "assets/tab/task.png",
+        "selectedIconPath": "assets/tab/task-active.png"
+      },
+      {
+        "pagePath": "pages/attendance/attendance",
+        "text": "签到",
+        "iconPath": "assets/tab/attendance.png",
+        "selectedIconPath": "assets/tab/attendance-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "assets/tab/profile.png",
+        "selectedIconPath": "assets/tab/profile-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

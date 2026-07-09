@@ -1,0 +1,10 @@
+<view class="container">
+  <view class="card">
+    <text class="section-title">任务说明</text>
+    <text class="meta">{{task.title || ''}}</text>
+    <textarea class="textarea" placeholder="填写提交说明" value="{{content}}" bindinput="onContent" />
+    <button class="btn-secondary" bindtap="chooseFile">选择附件（可选）</button>
+    <text class="meta" wx:if="{{fileName}}">已选：{{fileName}}</text>
+    <button class="btn-primary" loading="{{loading}}" bindtap="handleSubmit">确认提交</button>
+  </view>
+</view>

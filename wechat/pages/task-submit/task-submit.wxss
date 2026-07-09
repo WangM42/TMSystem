@@ -1,0 +1,7 @@
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #3d5f4f;
+  margin-bottom: 12rpx;
+}

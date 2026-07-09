@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+Flask-Bcrypt
+python-dotenv
+pandas
+openpyxl
+python-docx
+PyMySQL

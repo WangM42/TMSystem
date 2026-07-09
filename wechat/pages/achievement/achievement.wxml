@@ -1,0 +1,22 @@
+<view class="container">
+  <text class="page-title">成果提交</text>
+  <text class="page-desc">上传成果文件并提交审核</text>
+
+  <view class="card">
+    <text class="section-title">当前状态</text>
+    <text class="meta">状态：{{statusText}}</text>
+    <text class="meta" wx:if="{{achievement}}">版本数：{{achievement.versions ? achievement.versions.length : 0}}</text>
+  </view>
+
+  <view class="card">
+    <text class="section-title">上传成果文件</text>
+    <button class="btn-secondary" bindtap="chooseFile">选择文件</button>
+    <text class="meta" wx:if="{{fileName}}">已选：{{fileName}}</text>
+    <button class="btn-primary" disabled="{{!filePath}}" bindtap="upload">上传</button>
+  </view>
+
+  <view class="card">
+    <button class="btn-primary" wx:if="{{isLeader}}" bindtap="submitToTeacher">提交成果给教师</button>
+    <button class="btn-primary" wx:else bindtap="submitToLeader">提交给队长审核</button>
+  </view>
+</view>

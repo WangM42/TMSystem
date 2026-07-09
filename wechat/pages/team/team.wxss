@@ -1,0 +1,45 @@
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #3d5f4f;
+  margin-bottom: 16rpx;
+}
+
+.team-name {
+  display: block;
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #3d5f4f;
+}
+
+.meta {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #6b7f72;
+}
+
+.actions {
+  margin-top: 20rpx;
+}
+
+.member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #e8f0e8;
+}
+
+.member-name {
+  display: block;
+  font-size: 28rpx;
+  color: #3d4f44;
+}
+
+.member-no {
+  display: block;
+  font-size: 22rpx;
+  color: #6b7f72;
+}

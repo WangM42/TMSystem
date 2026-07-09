@@ -1,0 +1,40 @@
+<view class="container">
+  <text class="page-title">我的团队</text>
+  <text class="page-desc">创建团队、邀请成员、提交审核</text>
+
+  <block wx:if="{{!team}}">
+    <view class="card">
+      <text class="section-title">创建团队</text>
+      <input class="input" placeholder="团队名称" value="{{createName}}" bindinput="onCreateName" />
+      <input class="input" placeholder="团队口号" value="{{createSlogan}}" bindinput="onCreateSlogan" />
+      <button class="btn-primary" bindtap="handleCreate">创建</button>
+    </view>
+    <view class="card">
+      <text class="section-title">邀请码加入</text>
+      <input class="input" placeholder="输入邀请码" value="{{inviteCode}}" bindinput="onInviteCode" />
+      <button class="btn-primary" bindtap="handleJoin">加入团队</button>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="card">
+      <text class="team-name">{{team.team_name}}</text>
+      <text class="meta">{{team.slogan || '暂无口号'}}</text>
+      <text class="meta">审核状态：{{reviewText}}</text>
+      <text class="meta">邀请码：{{team.invite_code}}</text>
+      <view class="actions" wx:if="{{isLeader && !team.is_locked}}">
+        <button class="btn-secondary" bindtap="handleSubmitReview">提交审核</button>
+      </view>
+    </view>
+    <view class="card">
+      <text class="section-title">队员列表</text>
+      <view class="member" wx:for="{{team.members}}" wx:key="user_id">
+        <view>
+          <text class="member-name">{{item.name || item.username}}</text>
+          <text class="member-no">学号：{{item.student_no || '-'}}</text>
+        </view>
+        <text class="tag {{item.is_leader ? 'ok' : 'pending'}}">{{item.is_leader ? '队长' : '队员'}}</text>
+      </view>
+    </view>
+  </block>
+</view>

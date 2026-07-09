@@ -1,0 +1,12 @@
+<view class="container">
+  <text class="page-title">站内消息</text>
+  <view class="card msg" wx:for="{{messages}}" wx:key="id" bindtap="markRead" data-id="{{item.id}}">
+    <view class="row-between">
+      <text class="msg-title">{{item.title || '系统消息'}}</text>
+      <text class="tag {{item.is_read ? 'pending' : 'active'}}">{{item.is_read ? '已读' : '未读'}}</text>
+    </view>
+    <text class="meta">{{item.content}}</text>
+    <text class="meta">{{item.created_at}}</text>
+  </view>
+  <view class="empty" wx:if="{{messages.length === 0}}">暂无消息</view>
+</view>

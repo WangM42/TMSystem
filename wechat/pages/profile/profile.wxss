@@ -1,0 +1,22 @@
+.profile .name {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #3d5f4f;
+  margin-bottom: 12rpx;
+}
+
+.menu-list {
+  padding: 0 24rpx;
+}
+
+.menu-row {
+  padding: 28rpx 0;
+  border-bottom: 1rpx solid #e8f0e8;
+  color: #3d4f44;
+}
+
+.logout {
+  margin-top: 40rpx;
+  width: 100%;
+}

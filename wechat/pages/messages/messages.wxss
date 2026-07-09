@@ -1,0 +1,5 @@
+.msg-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #3d5f4f;
+}

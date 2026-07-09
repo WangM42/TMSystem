@@ -1,0 +1,14 @@
+.task-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #3d5f4f;
+}
+
+.actions {
+  margin-top: 16rpx;
+  display: flex;
+}
+
+.actions button + button {
+  margin-left: 16rpx;
+}
